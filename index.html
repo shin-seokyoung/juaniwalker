@@ -109,7 +109,7 @@ tr.hl td { background:var(--hl); transition:background .4s; }
 .ep-card .mt { color:var(--sub); font-size:13px; }
 .ep-card .bt { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:8px; }
 .ep-card .bt button { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:4px 11px; font-size:12.5px; cursor:pointer; }
-.ep-card .bt button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+.ep-card .bt button[aria-pressed="true"], .ep-card .bt button[aria-expanded="true"] { border-color:var(--accent); color:var(--accent); }
 .ep-card .bt .lk { color:var(--sub); text-decoration:none; font-size:13px; padding:0 4px; }
 .ep-rows { grid-column:1 / -1; margin-top:10px; border-top:1px solid var(--line); }
 .ep-rows table.diary { font-size:13.5px; }
@@ -588,8 +588,9 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/zmyyazsjH28" target="_blank" rel="noopener">그는 태평양을 어떻게 건넜는가 (특별편)</a></div>
     <div class="rt">도쿄 → 알래스카</div>
     <div class="mt">📺 2026.09.08 게시 · 기항지 기준 개략 항로</div>
-    <div class="bt"><button data-epmap="zmyyazsjH28">🗺️ 지도에서 보기</button><a href="#d-2026-05-09" class="gd" data-d="2026-05-09">이동 일지</a><a href="#v-zmyyazsjH28" class="lk" title="이 편 링크">#</a></div>
+    <div class="bt"><button data-epmap="zmyyazsjH28">🗺️ 지도에서 보기</button><button data-eprows="zmyyazsjH28" data-epdate="2026-05-09" aria-expanded="false" aria-controls="episode-diary-zmyyazsjH28">📖 이동 일지 펼치기</button><a href="#v-zmyyazsjH28" class="lk" title="이 편 링크">#</a></div>
   </div>
+  <div class="ep-rows" id="episode-diary-zmyyazsjH28" hidden></div>
 </article>
 <article class="ep-card" id="v-nW371aGOj-k" data-v="nW371aGOj-k" data-leg="6">
   <a class="th" href="https://youtu.be/nW371aGOj-k" aria-label="일본을 떠나 알래스카로 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/nW371aGOj-k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
@@ -695,8 +696,9 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/qKlNvXU-LFs" target="_blank" rel="noopener">일본이 봄을 맞는 방법 (특별편)</a></div>
     <div class="mt">📺 2026.02.03 게시</div>
-    <div class="bt"><button data-epmap="qKlNvXU-LFs">🗺️ 지도에서 보기</button><a href="#d-2026-02-03" class="gd" data-d="2026-02-03">이동 일지</a><a href="#v-qKlNvXU-LFs" class="lk" title="이 편 링크">#</a></div>
+    <div class="bt"><button data-epmap="qKlNvXU-LFs">🗺️ 지도에서 보기</button><button data-eprows="qKlNvXU-LFs" data-epdate="2026-02-03" aria-expanded="false" aria-controls="episode-diary-qKlNvXU-LFs">📖 이동 일지 펼치기</button><a href="#v-qKlNvXU-LFs" class="lk" title="이 편 링크">#</a></div>
   </div>
+  <div class="ep-rows" id="episode-diary-qKlNvXU-LFs" hidden></div>
 </article>
 <article class="ep-card" id="v-ozEXVIpopsc" data-v="ozEXVIpopsc" data-leg="4">
   <a class="th" href="https://youtu.be/ozEXVIpopsc" aria-label="현시점 가장 유명한 일본인의 고향을 지나 (이와테 현 1부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ozEXVIpopsc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
@@ -714,8 +716,9 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/v3ubYpairSc" target="_blank" rel="noopener">일본 경찰은 검문시 무엇을 물어볼까? (특별편)</a></div>
     <div class="mt">📺 2026.05.15 게시</div>
-    <div class="bt"><button data-epmap="v3ubYpairSc">🗺️ 지도에서 보기</button><a href="#d-2026-01-25" class="gd" data-d="2026-01-25">이동 일지</a><a href="#v-v3ubYpairSc" class="lk" title="이 편 링크">#</a></div>
+    <div class="bt"><button data-epmap="v3ubYpairSc">🗺️ 지도에서 보기</button><button data-eprows="v3ubYpairSc" data-epdate="2026-01-25" aria-expanded="false" aria-controls="episode-diary-v3ubYpairSc">📖 이동 일지 펼치기</button><a href="#v-v3ubYpairSc" class="lk" title="이 편 링크">#</a></div>
   </div>
+  <div class="ep-rows" id="episode-diary-v3ubYpairSc" hidden></div>
 </article>
 <article class="ep-card" id="v-eB5TsyIp5F4" data-v="eB5TsyIp5F4" data-leg="4">
   <a class="th" href="https://youtu.be/eB5TsyIp5F4" aria-label="날 위해 눈물 흘려준 과자가게 아주머니 (미야기 현 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/eB5TsyIp5F4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
@@ -2209,12 +2212,14 @@ function showTab(t) {
   document.getElementById('daysView').hidden = t !== 'days';
 }
 document.querySelectorAll('.tabs [data-tab]').forEach((b) => b.onclick = () => showTab(b.dataset.tab));
-function epRows(id, force) {
-  const card = document.getElementById('v-' + id); if (!card) return;
-  const box = card.querySelector('.ep-rows'), btn = card.querySelector('[data-eprows]');
-  const open = force != null ? force : box.hidden;
+function epRows(button) {
+  const box = button.closest('.ep-card').querySelector('.ep-rows');
+  const date = button.dataset.epdate;
+  const open = box.hidden;
   if (open && !box.childElementCount) {
-    const rows = [...document.querySelectorAll('#daysView tr[data-v="' + id + '"]')].sort((a, b) => (a.id < b.id ? -1 : 1));   // 편 안에서는 날짜 순
+    const selector = date ? '#daysView tr[id="d-' + date + '"]' : '#daysView tr[data-v="' + button.dataset.eprows + '"]';
+    const rows = [...document.querySelectorAll(selector)].sort((a, b) => a.id.localeCompare(b.id));
+    if (!rows.length) return;
     const t = document.createElement('table'); t.className = 'diary';
     t.innerHTML = '<thead><tr><th class="c-d">날짜</th><th>구간</th><th class="c-k">거리</th><th>이야기</th></tr></thead>';
     const tb = document.createElement('tbody');
@@ -2222,7 +2227,8 @@ function epRows(id, force) {
     t.appendChild(tb); box.appendChild(t);
   }
   box.hidden = !open;
-  if (btn) { btn.textContent = open ? '📖 일지 접기' : '📖 일지 펼치기'; btn.setAttribute('aria-pressed', String(open)); }
+  button.textContent = (date ? '📖 이동 일지' : '📖 일지') + (open ? ' 접기' : ' 펼치기');
+  button.setAttribute('aria-expanded', String(open));
 }
 function goEp(id) {
   const card = document.getElementById('v-' + id); if (!card) return;
@@ -2232,7 +2238,7 @@ function goEp(id) {
 }
 document.getElementById('eps').addEventListener('click', (ev) => {
   const m = ev.target.closest('[data-epmap]'); if (m && typeof L !== 'undefined') { epMapShow(m.dataset.epmap); return; }
-  const r = ev.target.closest('[data-eprows]'); if (r) { epRows(r.dataset.eprows); return; }
+  const r = ev.target.closest('[data-eprows]'); if (r) { epRows(r); return; }
   const lk = ev.target.closest('a.lk'); if (lk) { ev.preventDefault(); const id = lk.closest('.ep-card').dataset.v; history.replaceState(null, '', '#v-' + id); goEp(id); }
 });
 
