@@ -113,9 +113,6 @@ tr.hl td { background:var(--hl); transition:background .4s; }
 .ep-card .bt .lk { color:var(--sub); text-decoration:none; font-size:13px; padding:0 4px; }
 .ep-rows { grid-column:1 / -1; margin-top:10px; border-top:1px solid var(--line); }
 .ep-rows table.diary { font-size:13.5px; }
-.ep-mini { font-size:13px; color:var(--sub); padding:4px 12px; scroll-margin-top:12px; }
-.ep-mini a { color:var(--sub); }
-.ep-mini span { margin-left:4px; }
 .toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:0 0 12px; font-size:13px; }
 .toolbar input[type=date] { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:8px; padding:4px 8px; font:inherit; font-size:13px; }
 .toolbar button { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:5px 12px; font-size:13px; cursor:pointer; }
@@ -179,7 +176,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
 <div class="wrap">
 <header>
   <h1>🚶 좡발짱 도보 트래커</h1>
-  <p>유튜버 <a href="https://www.youtube.com/@walkforneko" target="_blank" rel="noopener">JuaniWalker 좡발짱</a>의 도보 세계일주를 영상 기준으로 따라가는 <b>비공식 팬사이트</b>입니다. · 마지막 갱신 2026.12.08</p>
+  <p>유튜버 <a href="https://www.youtube.com/@walkforneko" target="_blank" rel="noopener">JuaniWalker 좡발짱</a>의 도보 세계일주를 영상 기준으로 따라가는 <b>비공식 팬사이트</b>입니다. · 마지막 갱신 2026.12.09</p>
 </header>
 <nav class="nav" aria-label="주 메뉴">
   <a href="#journey-map">지도</a><a href="#diary">도보일지</a><a href="#highlights">주요 장면</a><a href="#journey">여정 소개</a>
@@ -236,10 +233,10 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <label>구간 <select id="diary-leg"><option value="">전체 구간</option><option value="0">① 한국 — 평택 → 부산</option><option value="1">② 일본 규슈 — 후쿠오카 → 오이타</option><option value="2">③ 일본 시코쿠 — 사다미사키 → 도쿠시마</option><option value="3">④ 일본 혼슈 서부 — 와카야마 → 나고야·치류</option><option value="4">⑤ 일본 혼슈 동부 — 시즈오카 → 도쿄 → 아오모리</option><option value="5">⑥ 일본 홋카이도 — 하코다테 → 노삿푸곶</option><option value="6">⑦ 미국 알래스카 — 앵커리지 → 알칸 국경</option><option value="7">⑧ 캐나다 유콘 — 비버 크릭 → 왓슨레이크</option><option value="8">⑨ 캐나다 BC — 로워포스트 → 프로펫리버</option><option value="9">⑩ 미국 동부 (번외편) — 마이애미 → 뉴욕</option></select></label>
 </div>
 <div class="result-panel" id="diary-results" hidden><p role="status"></p><ul class="results"></ul></div>
-<div class="tabs" role="tablist"><button role="tab" data-tab="days" aria-selected="true">📅 날짜별</button><button role="tab" data-tab="eps" aria-selected="false">🎬 편별 <span class="cnt">72편</span></button></div>
+<div class="tabs" role="tablist"><button role="tab" data-tab="days" aria-selected="true">📅 날짜별</button><button role="tab" data-tab="eps" aria-selected="false">🎬 편별 <span class="cnt">84편</span></button></div>
 <section id="eps" class="eps" hidden>
 <article class="ep-card" id="v-BkEvoOQeAeE" data-v="BkEvoOQeAeE" data-leg="9">
-  <a class="th" href="https://youtu.be/BkEvoOQeAeE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/BkEvoOQeAeE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/BkEvoOQeAeE" aria-label="맨발로 지나야 하는 길 | 마이애미-뉴욕 도보종주 제3편 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/BkEvoOQeAeE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#862e9c"></span><a href="https://youtu.be/BkEvoOQeAeE" target="_blank" rel="noopener">맨발로 지나야 하는 길 | 마이애미-뉴욕 도보종주 제3편</a></div>
     <div class="rt"><b>포트로더데일 · Ocean Beach Club Hotel</b> <span class="ar">→</span> <b>웨스트팜비치 <span class="nil">(숙영지 미확인)</span></b></div>
@@ -250,7 +247,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-elvdVy-FsQ8" data-v="elvdVy-FsQ8" data-leg="9">
-  <a class="th" href="https://youtu.be/elvdVy-FsQ8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/elvdVy-FsQ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/elvdVy-FsQ8" aria-label="미국의 베네치아, 포트로더데일 | 마이애미-뉴욕 도보종주 제2편 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/elvdVy-FsQ8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#862e9c"></span><a href="https://youtu.be/elvdVy-FsQ8" target="_blank" rel="noopener">미국의 베네치아, 포트로더데일 | 마이애미-뉴욕 도보종주 제2편</a></div>
     <div class="rt"><b>할리우드비치 · Hyde Beach House</b> <span class="ar">→</span> <b>포트로더데일 · Ocean Beach Club Hotel</b></div>
@@ -261,7 +258,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-WWHnmcqDOrI" data-v="WWHnmcqDOrI" data-leg="9">
-  <a class="th" href="https://youtu.be/WWHnmcqDOrI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/WWHnmcqDOrI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/WWHnmcqDOrI" aria-label="마이애미에서 뉴욕까지 걸어갑니다 | 제1편 마이애미 벗어나기 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/WWHnmcqDOrI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#862e9c"></span><a href="https://youtu.be/WWHnmcqDOrI" target="_blank" rel="noopener">마이애미에서 뉴욕까지 걸어갑니다 | 제1편 마이애미 벗어나기</a></div>
     <div class="rt"><b>마이애미비치 · 사우스 포인트 파크 피어 초입</b> <span class="ar">→</span> <b>할리우드비치 · Hyde Beach House</b></div>
@@ -272,7 +269,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-WioICMhclsU" data-v="WioICMhclsU" data-leg="8">
-  <a class="th" href="https://youtu.be/WioICMhclsU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/WioICMhclsU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/WioICMhclsU" aria-label="캐나다 시즌1 마지막 이야기 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/WioICMhclsU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/WioICMhclsU" target="_blank" rel="noopener">캐나다 시즌1 마지막 이야기</a></div>
     <div class="rt"><b>포트넬슨 · Super 8 by Wyndham Fort Nelson</b> <span class="ar">→</span> <b>프로펫리버 <span class="nil">(숙영지 미확인)</span></b></div>
@@ -282,10 +279,24 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-r53e2xBhgBw" data-leg="8">🎬 <a href="https://youtu.be/r53e2xBhgBw" target="_blank" rel="noopener">알래스카 에필로그</a> <span>2026.10.26 게시</span></div>
-<div class="ep-mini" id="v-_YO2CxDC_2A" data-leg="8">🎬 <a href="https://youtu.be/_YO2CxDC_2A" target="_blank" rel="noopener">록키산맥 에필로그</a> <span>2026.10.26 게시</span></div>
+<article class="ep-card" id="v-r53e2xBhgBw" data-v="r53e2xBhgBw" data-leg="8">
+  <a class="th" href="https://youtu.be/r53e2xBhgBw" aria-label="알래스카 에필로그 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/r53e2xBhgBw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/r53e2xBhgBw" target="_blank" rel="noopener">알래스카 에필로그</a></div>
+    <div class="mt">📺 2026.10.26 게시</div>
+    <div class="bt"><a href="#v-r53e2xBhgBw" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
+<article class="ep-card" id="v-_YO2CxDC_2A" data-v="_YO2CxDC_2A" data-leg="8">
+  <a class="th" href="https://youtu.be/_YO2CxDC_2A" aria-label="록키산맥 에필로그 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_YO2CxDC_2A/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/_YO2CxDC_2A" target="_blank" rel="noopener">록키산맥 에필로그</a></div>
+    <div class="mt">📺 2026.10.26 게시</div>
+    <div class="bt"><a href="#v-_YO2CxDC_2A" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-MaLN6lAdZpw" data-v="MaLN6lAdZpw" data-leg="8">
-  <a class="th" href="https://youtu.be/MaLN6lAdZpw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/MaLN6lAdZpw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/MaLN6lAdZpw" aria-label="로키산맥에서 불곰 세마리를 만났습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/MaLN6lAdZpw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/MaLN6lAdZpw" target="_blank" rel="noopener">로키산맥에서 불곰 세마리를 만났습니다</a></div>
     <div class="rt"><b>스톤마운틴 주립공원 · 써밋패스 넘어 도로변 야영</b> <span class="ar">→</span> <b>포트넬슨 · Super 8 by Wyndham Fort Nelson</b></div>
@@ -296,7 +307,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-q4zyWwHxINM" data-v="q4zyWwHxINM" data-leg="8">
-  <a class="th" href="https://youtu.be/q4zyWwHxINM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/q4zyWwHxINM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/q4zyWwHxINM" aria-label="걸어서 로키산맥을 넘어보았습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/q4zyWwHxINM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/q4zyWwHxINM" target="_blank" rel="noopener">걸어서 로키산맥을 넘어보았습니다</a></div>
     <div class="rt"><b>문초레이크 · Double G Service</b> <span class="ar">→</span> <b>스톤마운틴 주립공원 · 써밋패스 넘어 도로변 야영</b></div>
@@ -307,7 +318,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-Ku_9Lngu2jk" data-v="Ku_9Lngu2jk" data-leg="8">
-  <a class="th" href="https://youtu.be/Ku_9Lngu2jk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ku_9Lngu2jk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Ku_9Lngu2jk" aria-label="로키산맥까지 야생 버팔로들과 함께 걸어가 봤습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ku_9Lngu2jk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/Ku_9Lngu2jk" target="_blank" rel="noopener">로키산맥까지 야생 버팔로들과 함께 걸어가 봤습니다</a></div>
     <div class="rt"><b>코울리버 · Coal River Services</b> <span class="ar">→</span> <b>문초레이크 · Double G Service</b></div>
@@ -318,7 +329,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-IvccFfgOFM4" data-v="IvccFfgOFM4" data-leg="8">
-  <a class="th" href="https://youtu.be/IvccFfgOFM4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/IvccFfgOFM4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/IvccFfgOFM4" aria-label="캐나다를 3달 가까이 걸으면 생기는 일 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/IvccFfgOFM4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#087f5b"></span><a href="https://youtu.be/IvccFfgOFM4" target="_blank" rel="noopener">캐나다를 3달 가까이 걸으면 생기는 일</a></div>
     <div class="rt"><b>왓슨레이크 · A Nicer Motel</b> <span class="ar">→</span> <b>코울리버 · Coal River Services</b></div>
@@ -329,7 +340,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-unAzV-1Fw5w" data-v="unAzV-1Fw5w" data-leg="7">
-  <a class="th" href="https://youtu.be/unAzV-1Fw5w" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/unAzV-1Fw5w/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/unAzV-1Fw5w" aria-label="가장 가고 싶은 곳이 어디인가요? 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/unAzV-1Fw5w/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/unAzV-1Fw5w" target="_blank" rel="noopener">가장 가고 싶은 곳이 어디인가요?</a></div>
     <div class="rt"><b>스위프트리버 · 컨티넨탈 디바이드 로지</b> <span class="ar">→</span> <b>왓슨레이크 · A Nicer Motel</b></div>
@@ -339,9 +350,16 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-ED6j5xueJFo" data-leg="7">🎬 <a href="https://youtu.be/ED6j5xueJFo" target="_blank" rel="noopener">(특별편) 풍성한 한가위 되세요!</a> <span>2026.09.24 게시</span></div>
+<article class="ep-card" id="v-ED6j5xueJFo" data-v="ED6j5xueJFo" data-leg="7">
+  <a class="th" href="https://youtu.be/ED6j5xueJFo" aria-label="(특별편) 풍성한 한가위 되세요! 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ED6j5xueJFo/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/ED6j5xueJFo" target="_blank" rel="noopener">(특별편) 풍성한 한가위 되세요!</a></div>
+    <div class="mt">📺 2026.09.24 게시</div>
+    <div class="bt"><a href="#v-ED6j5xueJFo" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-KYMGMDxbXro" data-v="KYMGMDxbXro" data-leg="7">
-  <a class="th" href="https://youtu.be/KYMGMDxbXro" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KYMGMDxbXro/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/KYMGMDxbXro" aria-label="캐나다 오지에서 전기가 방전되었습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KYMGMDxbXro/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/KYMGMDxbXro" target="_blank" rel="noopener">캐나다 오지에서 전기가 방전되었습니다</a></div>
     <div class="rt"><b>유콘 · Yukon Motel &amp; Restaurant</b> <span class="ar">→</span> <b>스위프트리버 도로관리사업소</b></div>
@@ -352,7 +370,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-PfytsT-PZYM" data-v="PfytsT-PZYM" data-leg="7">
-  <a class="th" href="https://youtu.be/PfytsT-PZYM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PfytsT-PZYM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/PfytsT-PZYM" aria-label="캐나다 테슬린강이 들려주는 이야기들 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PfytsT-PZYM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/PfytsT-PZYM" target="_blank" rel="noopener">캐나다 테슬린강이 들려주는 이야기들</a></div>
     <div class="rt"><b>존슨즈크로싱 로지</b> <span class="ar">→</span> <b>유콘 · Yukon Motel &amp; Restaurant</b></div>
@@ -363,7 +381,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-xlGW7dK3QvI" data-v="xlGW7dK3QvI" data-leg="7">
-  <a class="th" href="https://youtu.be/xlGW7dK3QvI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xlGW7dK3QvI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/xlGW7dK3QvI" aria-label="고집이 꺾인 날의 기묘한 경험 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xlGW7dK3QvI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/xlGW7dK3QvI" target="_blank" rel="noopener">고집이 꺾인 날의 기묘한 경험</a></div>
     <div class="rt"><b>유콘 · 제이크스코너 야영</b> <span class="ar">→</span> <b>존슨즈크로싱 로지</b></div>
@@ -374,7 +392,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-XEEa4zD7918" data-v="XEEa4zD7918" data-leg="7">
-  <a class="th" href="https://youtu.be/XEEa4zD7918" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/XEEa4zD7918/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/XEEa4zD7918" aria-label="캐나다 마쉬레이크를 지나면 생기는 일 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/XEEa4zD7918/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/XEEa4zD7918" target="_blank" rel="noopener">캐나다 마쉬레이크를 지나면 생기는 일</a></div>
     <div class="rt"><b>화이트호스 · 유콘 모터사이클 파크</b> <span class="ar">→</span> <b>유콘 · 제이크스코너 야영</b></div>
@@ -384,9 +402,8 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-zmyyazsjH28" data-leg="7">🎬 <a href="https://youtu.be/zmyyazsjH28" target="_blank" rel="noopener">그는 태평양을 어떻게 건넜는가 (특별편)</a> <span>2026.09.08 게시 · 도쿄 → 알래스카</span></div>
 <article class="ep-card" id="v-VI-KqwGzJjU" data-v="VI-KqwGzJjU" data-leg="7">
-  <a class="th" href="https://youtu.be/VI-KqwGzJjU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VI-KqwGzJjU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/VI-KqwGzJjU" aria-label="걷지 않는 날, 화이트호스에서 무엇을 했을까? 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VI-KqwGzJjU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/VI-KqwGzJjU" target="_blank" rel="noopener">걷지 않는 날, 화이트호스에서 무엇을 했을까?</a></div>
     <div class="rt"><b>포터크릭 · 카사 로마 모텔</b> <span class="ar">→</span> <b>화이트호스 · 유콘 모터사이클 파크</b></div>
@@ -397,7 +414,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-FNiquEBFUk4" data-v="FNiquEBFUk4" data-leg="7">
-  <a class="th" href="https://youtu.be/FNiquEBFUk4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/FNiquEBFUk4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/FNiquEBFUk4" aria-label="생존신고 겸 Q&amp;A 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/FNiquEBFUk4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/FNiquEBFUk4" target="_blank" rel="noopener">생존신고 겸 Q&amp;A</a></div>
     <div class="rt"><b>스위프트리버 도로관리사업소</b> <span class="ar">→</span> <b>스위프트리버 · 컨티넨탈 디바이드 로지</b></div>
@@ -408,7 +425,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-uDWemsPKWl8" data-v="uDWemsPKWl8" data-leg="7">
-  <a class="th" href="https://youtu.be/uDWemsPKWl8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/uDWemsPKWl8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/uDWemsPKWl8" aria-label="모여봐요 동물의숲 캐나다 화이트호스로 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/uDWemsPKWl8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/uDWemsPKWl8" target="_blank" rel="noopener">모여봐요 동물의숲 캐나다 화이트호스로</a></div>
     <div class="rt"><b>헤인스정션 · 클루아니 파크 인 &amp; RV 파크</b> <span class="ar">→</span> <b>포터크릭 · 카사 로마 모텔</b></div>
@@ -418,9 +435,16 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-L8cI7KTO5tc" data-leg="7">🎬 <a href="https://youtu.be/L8cI7KTO5tc" target="_blank" rel="noopener">3만 감사드립니다!! 뭐라도 해야될거같아서..</a> <span>2026.08.24 게시</span></div>
+<article class="ep-card" id="v-L8cI7KTO5tc" data-v="L8cI7KTO5tc" data-leg="7">
+  <a class="th" href="https://youtu.be/L8cI7KTO5tc" aria-label="3만 감사드립니다!! 뭐라도 해야될거같아서.. 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/L8cI7KTO5tc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/L8cI7KTO5tc" target="_blank" rel="noopener">3만 감사드립니다!! 뭐라도 해야될거같아서..</a></div>
+    <div class="mt">📺 2026.08.24 게시</div>
+    <div class="bt"><a href="#v-L8cI7KTO5tc" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-egdeaWGtHrc" data-v="egdeaWGtHrc" data-leg="7">
-  <a class="th" href="https://youtu.be/egdeaWGtHrc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/egdeaWGtHrc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/egdeaWGtHrc" aria-label="칼바람 나락에 오신 걸 환영합니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/egdeaWGtHrc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/egdeaWGtHrc" target="_blank" rel="noopener">칼바람 나락에 오신 걸 환영합니다</a></div>
     <div class="rt"><b>디스트럭션베이 · 딸보암 모텔 26호실</b> <span class="ar">→</span> <b>헤인스정션 · 클루아니 파크 인 &amp; RV 파크</b></div>
@@ -430,9 +454,16 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-wBHH2p893Ws" data-leg="7">🎬 <a href="https://youtu.be/wBHH2p893Ws" target="_blank" rel="noopener">생존신고 및 주요공지(Q&amp;A)</a> <span>2026.08.17 게시</span></div>
+<article class="ep-card" id="v-wBHH2p893Ws" data-v="wBHH2p893Ws" data-leg="7">
+  <a class="th" href="https://youtu.be/wBHH2p893Ws" aria-label="생존신고 및 주요공지(Q&amp;A) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/wBHH2p893Ws/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/wBHH2p893Ws" target="_blank" rel="noopener">생존신고 및 주요공지(Q&amp;A)</a></div>
+    <div class="mt">📺 2026.08.17 게시</div>
+    <div class="bt"><a href="#v-wBHH2p893Ws" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-W760VWUaOZk" data-v="W760VWUaOZk" data-leg="7">
-  <a class="th" href="https://youtu.be/W760VWUaOZk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/W760VWUaOZk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/W760VWUaOZk" aria-label="그는 왜 살이 안 빠지는가 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/W760VWUaOZk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/W760VWUaOZk" target="_blank" rel="noopener">그는 왜 살이 안 빠지는가</a></div>
     <div class="rt"><b>유콘 · 알래스카 하이웨이 도로변 야영</b> <span class="ar">→</span> <b>디스트럭션베이 · 딸보암 모텔 26호실</b></div>
@@ -443,7 +474,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-2PvBlHvTqWw" data-v="2PvBlHvTqWw" data-leg="7">
-  <a class="th" href="https://youtu.be/2PvBlHvTqWw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/2PvBlHvTqWw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/2PvBlHvTqWw" aria-label="평범한 사람은 출입금지, 알래스카 하이웨이 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/2PvBlHvTqWw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/2PvBlHvTqWw" target="_blank" rel="noopener">평범한 사람은 출입금지, 알래스카 하이웨이</a></div>
     <div class="rt"><b>비버크릭 · 1202 롯지 비버크릭</b> <span class="ar">→</span> <b>유콘 · 알래스카 하이웨이 도로변 야영</b></div>
@@ -453,10 +484,24 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-bGDfB3m_A5o" data-leg="7">🎬 <a href="https://youtu.be/bGDfB3m_A5o" target="_blank" rel="noopener">2만 감사드립니다! (채팅은 못 읽어요🥹)</a> <span>2026.08.04 게시</span></div>
-<div class="ep-mini" id="v--AbhIWpLc_8" data-leg="7">🎬 <a href="https://youtu.be/-AbhIWpLc_8" target="_blank" rel="noopener">생존신고 겸 뽀글이</a> <span>2026.08.01 게시</span></div>
+<article class="ep-card" id="v-bGDfB3m_A5o" data-v="bGDfB3m_A5o" data-leg="7">
+  <a class="th" href="https://youtu.be/bGDfB3m_A5o" aria-label="2만 감사드립니다! (채팅은 못 읽어요🥹) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bGDfB3m_A5o/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/bGDfB3m_A5o" target="_blank" rel="noopener">2만 감사드립니다! (채팅은 못 읽어요🥹)</a></div>
+    <div class="mt">📺 2026.08.04 게시</div>
+    <div class="bt"><a href="#v-bGDfB3m_A5o" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
+<article class="ep-card" id="v--AbhIWpLc_8" data-v="-AbhIWpLc_8" data-leg="7">
+  <a class="th" href="https://youtu.be/-AbhIWpLc_8" aria-label="생존신고 겸 뽀글이 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-AbhIWpLc_8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/-AbhIWpLc_8" target="_blank" rel="noopener">생존신고 겸 뽀글이</a></div>
+    <div class="mt">📺 2026.08.01 게시</div>
+    <div class="bt"><a href="#v--AbhIWpLc_8" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-LNu5tMIaMR0" data-v="LNu5tMIaMR0" data-leg="7">
-  <a class="th" href="https://youtu.be/LNu5tMIaMR0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LNu5tMIaMR0/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/LNu5tMIaMR0" aria-label="알래스카를 떠나 캐나다로 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LNu5tMIaMR0/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#5c7cfa"></span><a href="https://youtu.be/LNu5tMIaMR0" target="_blank" rel="noopener">알래스카를 떠나 캐나다로 (특별편)</a></div>
     <div class="rt"><b>알래스카 · 국경 6km 앞 도로변 야영</b> <span class="ar">→</span> <b>비버크릭 · 1202 롯지 비버크릭</b></div>
@@ -467,7 +512,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-T5cv81iRhns" data-v="T5cv81iRhns" data-leg="6">
-  <a class="th" href="https://youtu.be/T5cv81iRhns" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/T5cv81iRhns/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/T5cv81iRhns" aria-label="한국인 최초, 걸어서 알래스카를 횡단했습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/T5cv81iRhns/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/T5cv81iRhns" target="_blank" rel="noopener">한국인 최초, 걸어서 알래스카를 횡단했습니다</a></div>
     <div class="rt"><b>톡 · 알래스칸 스토브스 호스텔</b> <span class="ar">→</span> <b>알래스카 · 국경 6km 앞 도로변 야영</b></div>
@@ -478,7 +523,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-9q2bxCA6dDE" data-v="9q2bxCA6dDE" data-leg="6">
-  <a class="th" href="https://youtu.be/9q2bxCA6dDE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/9q2bxCA6dDE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/9q2bxCA6dDE" aria-label="걸어서 알래스카 횡단, 폭우를 뚫고 마지막 마을 '톡'을 향해 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/9q2bxCA6dDE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/9q2bxCA6dDE" target="_blank" rel="noopener">걸어서 알래스카 횡단, 폭우를 뚫고 마지막 마을 '톡'을 향해</a></div>
     <div class="rt"><b>치스토차이나 · 레드이글 로지</b> <span class="ar">→</span> <b>톡 · 알래스칸 스토브스 호스텔</b></div>
@@ -488,10 +533,24 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-naR0eQaOSXo" data-leg="6">🎬 <a href="https://youtu.be/naR0eQaOSXo" target="_blank" rel="noopener">북극땅다람쥐의 치명성 (특별편)</a> <span>2026.07.26 게시</span></div>
-<div class="ep-mini" id="v-oOOzmgqZSg0" data-leg="6">🎬 <a href="https://youtu.be/oOOzmgqZSg0" target="_blank" rel="noopener">1만 감사드립니다! (채팅은 못 읽어요🥹)</a> <span>2026.07.23 게시</span></div>
+<article class="ep-card" id="v-naR0eQaOSXo" data-v="naR0eQaOSXo" data-leg="6">
+  <a class="th" href="https://youtu.be/naR0eQaOSXo" aria-label="북극땅다람쥐의 치명성 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/naR0eQaOSXo/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/naR0eQaOSXo" target="_blank" rel="noopener">북극땅다람쥐의 치명성 (특별편)</a></div>
+    <div class="mt">📺 2026.07.26 게시</div>
+    <div class="bt"><a href="#v-naR0eQaOSXo" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
+<article class="ep-card" id="v-oOOzmgqZSg0" data-v="oOOzmgqZSg0" data-leg="6">
+  <a class="th" href="https://youtu.be/oOOzmgqZSg0" aria-label="1만 감사드립니다! (채팅은 못 읽어요🥹) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/oOOzmgqZSg0/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/oOOzmgqZSg0" target="_blank" rel="noopener">1만 감사드립니다! (채팅은 못 읽어요🥹)</a></div>
+    <div class="mt">📺 2026.07.23 게시</div>
+    <div class="bt"><a href="#v-oOOzmgqZSg0" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-78Stg2XktXA" data-v="78Stg2XktXA" data-leg="6">
-  <a class="th" href="https://youtu.be/78Stg2XktXA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/78Stg2XktXA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/78Stg2XktXA" aria-label="알래스카를 걸으면 생기는 일 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/78Stg2XktXA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/78Stg2XktXA" target="_blank" rel="noopener">알래스카를 걸으면 생기는 일</a></div>
     <div class="rt"><b>유레카 · Slide Mountain Cabins &amp; RV Park</b> <span class="ar">→</span> <b>치스토차이나 · 레드이글 로지</b></div>
@@ -502,7 +561,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-3HuxWEyMeSM" data-v="3HuxWEyMeSM" data-leg="6">
-  <a class="th" href="https://youtu.be/3HuxWEyMeSM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/3HuxWEyMeSM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/3HuxWEyMeSM" aria-label="걸어서 알래스카 횡단도중 현지인이 가장 경계하는 야생동물을 만났습니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/3HuxWEyMeSM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/3HuxWEyMeSM" target="_blank" rel="noopener">걸어서 알래스카 횡단도중 현지인이 가장 경계하는 야생동물을 만났습니다</a></div>
     <div class="rt"><b>서튼 · 킹마운틴 캠핑장</b> <span class="ar">→</span> <b>유레카 · Slide Mountain Cabins &amp; RV Park</b></div>
@@ -513,7 +572,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-6e9JTioUKzs" data-v="6e9JTioUKzs" data-leg="6">
-  <a class="th" href="https://youtu.be/6e9JTioUKzs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/6e9JTioUKzs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/6e9JTioUKzs" aria-label="걸어서 알래스카를 횡단할 수 있을까? 미국인도 잘 하지않는 일을 시작합니다 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/6e9JTioUKzs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/6e9JTioUKzs" target="_blank" rel="noopener">걸어서 알래스카를 횡단할 수 있을까? 미국인도 잘 하지않는 일을 시작합니다</a></div>
     <div class="rt"><b>앵커리지 에어비앤비</b> <span class="ar">→</span> <b>서튼 · 킹마운틴 주립 캠핑장</b></div>
@@ -523,8 +582,17 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
+<article class="ep-card" id="v-zmyyazsjH28" data-v="zmyyazsjH28" data-leg="6">
+  <a class="th" href="https://youtu.be/zmyyazsjH28" aria-label="그는 태평양을 어떻게 건넜는가 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/zmyyazsjH28/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/zmyyazsjH28" target="_blank" rel="noopener">그는 태평양을 어떻게 건넜는가 (특별편)</a></div>
+    <div class="rt">도쿄 → 알래스카</div>
+    <div class="mt">📺 2026.09.08 게시</div>
+    <div class="bt"><a href="#d-2026-05-09" class="gd" data-d="2026-05-09">이동 일지</a><a href="#v-zmyyazsjH28" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-nW371aGOj-k" data-v="nW371aGOj-k" data-leg="6">
-  <a class="th" href="https://youtu.be/nW371aGOj-k" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/nW371aGOj-k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/nW371aGOj-k" aria-label="일본을 떠나 알래스카로 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/nW371aGOj-k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#e67700"></span><a href="https://youtu.be/nW371aGOj-k" target="_blank" rel="noopener">일본을 떠나 알래스카로 (특별편)</a></div>
     <div class="rt"><b>네무로</b> <span class="ar">→</span> <b>앵커리지 에어비앤비</b></div>
@@ -535,7 +603,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-7q2cPeOPRAI" data-v="7q2cPeOPRAI" data-leg="5">
-  <a class="th" href="https://youtu.be/7q2cPeOPRAI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7q2cPeOPRAI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/7q2cPeOPRAI" aria-label="걸어서 일본일주, 그 마지막 이야기 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7q2cPeOPRAI/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/7q2cPeOPRAI" target="_blank" rel="noopener">걸어서 일본일주, 그 마지막 이야기</a></div>
     <div class="rt"><b>앗케시초 · シーサイドインホテルあっけし</b> <span class="ar">→</span> <b>네무로 · 納沙布岬</b></div>
@@ -546,7 +614,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-nV8zzVN1Jxw" data-v="nV8zzVN1Jxw" data-leg="5">
-  <a class="th" href="https://youtu.be/nV8zzVN1Jxw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/nV8zzVN1Jxw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/nV8zzVN1Jxw" aria-label="한국인이 홋카이도 동부 시골을 걸으면 생기는 일 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/nV8zzVN1Jxw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/nV8zzVN1Jxw" target="_blank" rel="noopener">한국인이 홋카이도 동부 시골을 걸으면 생기는 일</a></div>
     <div class="rt"><b>시미즈초 · とまり屋Yumeatom</b> <span class="ar">→</span> <b>앗케시초 · シーサイドインホテルあっけし</b></div>
@@ -557,7 +625,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-vn1tVAGl0sU" data-v="vn1tVAGl0sU" data-leg="5">
-  <a class="th" href="https://youtu.be/vn1tVAGl0sU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vn1tVAGl0sU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/vn1tVAGl0sU" aria-label="일본 최대 불곰 서식지에서 야영 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vn1tVAGl0sU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/vn1tVAGl0sU" target="_blank" rel="noopener">일본 최대 불곰 서식지에서 야영</a></div>
     <div class="rt"><b>삿포로 · 스스키노 교차로</b> <span class="ar">→</span> <b>시미즈초 · とまり屋Yumeatom</b></div>
@@ -568,7 +636,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-fGUXofD3rcU" data-v="fGUXofD3rcU" data-leg="5">
-  <a class="th" href="https://youtu.be/fGUXofD3rcU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fGUXofD3rcU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/fGUXofD3rcU" aria-label="174일만에 걸어서 도착한 삿포로 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fGUXofD3rcU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/fGUXofD3rcU" target="_blank" rel="noopener">174일만에 걸어서 도착한 삿포로</a></div>
     <div class="rt"><b>슷쓰초 · 寿都 鰊御殿 주차장 노숙</b> <span class="ar">→</span> <b>삿포로 · 스스키노 교차로</b></div>
@@ -579,7 +647,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-1-w_DNsI4Ok" data-v="1-w_DNsI4Ok" data-leg="5">
-  <a class="th" href="https://youtu.be/1-w_DNsI4Ok" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1-w_DNsI4Ok/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/1-w_DNsI4Ok" aria-label="홋카이도에서 가장 얇은 부분 가로지르기 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1-w_DNsI4Ok/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/1-w_DNsI4Ok" target="_blank" rel="noopener">홋카이도에서 가장 얇은 부분 가로지르기</a></div>
     <div class="rt"><b>모리초 · ルーストンホテル</b> <span class="ar">→</span> <b>슷쓰초 · 寿都 鰊御殿 주차장 노숙</b></div>
@@ -590,7 +658,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-RA0owjJm5eY" data-v="RA0owjJm5eY" data-leg="5">
-  <a class="th" href="https://youtu.be/RA0owjJm5eY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RA0owjJm5eY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/RA0owjJm5eY" aria-label="일본 종주 최종장 돌입 (하코다테) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RA0owjJm5eY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#0c8599"></span><a href="https://youtu.be/RA0owjJm5eY" target="_blank" rel="noopener">일본 종주 최종장 돌입 (하코다테)</a></div>
     <div class="rt"><b>하코다테 · 津軽海峡フェリー 函館ターミナル</b> <span class="ar">→</span> <b>모리초 · ルーストンホテル</b></div>
@@ -601,7 +669,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-76dfxzZ_ykA" data-v="76dfxzZ_ykA" data-leg="4">
-  <a class="th" href="https://youtu.be/76dfxzZ_ykA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/76dfxzZ_ykA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/76dfxzZ_ykA" aria-label="드디어 일본 본섬, 혼슈 종주를 마쳤습니다 (아오모리) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/76dfxzZ_ykA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/76dfxzZ_ykA" target="_blank" rel="noopener">드디어 일본 본섬, 혼슈 종주를 마쳤습니다 (아오모리)</a></div>
     <div class="rt"><b>카즈노 · 亀の井ホテル 秋田湯瀬</b> <span class="ar">→</span> <b>아오모리 · 青森駅</b></div>
@@ -612,7 +680,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-qV0XKFZSVv4" data-v="qV0XKFZSVv4" data-leg="4">
-  <a class="th" href="https://youtu.be/qV0XKFZSVv4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/qV0XKFZSVv4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/qV0XKFZSVv4" aria-label="운 없으면 폭설에 고립, 하늘이 도왔습니다 (하치만타이) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/qV0XKFZSVv4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/qV0XKFZSVv4" target="_blank" rel="noopener">운 없으면 폭설에 고립, 하늘이 도왔습니다 (하치만타이)</a></div>
     <div class="rt"><b>모리오카 · 東横INN盛岡駅前</b> <span class="ar">→</span> <b>카즈노 · 亀の井ホテル 秋田湯瀬</b></div>
@@ -623,7 +691,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-ozEXVIpopsc" data-v="ozEXVIpopsc" data-leg="4">
-  <a class="th" href="https://youtu.be/ozEXVIpopsc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ozEXVIpopsc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/ozEXVIpopsc" aria-label="현시점 가장 유명한 일본인의 고향을 지나 (이와테 현 1부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ozEXVIpopsc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/ozEXVIpopsc" target="_blank" rel="noopener">현시점 가장 유명한 일본인의 고향을 지나 (이와테 현 1부)</a></div>
     <div class="rt"><b>쿠리하라 · ビジネスホテル築館</b> <span class="ar">→</span> <b>모리오카 · 東横INN盛岡駅前</b></div>
@@ -634,7 +702,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-eB5TsyIp5F4" data-v="eB5TsyIp5F4" data-leg="4">
-  <a class="th" href="https://youtu.be/eB5TsyIp5F4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/eB5TsyIp5F4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/eB5TsyIp5F4" aria-label="날 위해 눈물 흘려준 과자가게 아주머니 (미야기 현 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/eB5TsyIp5F4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/eB5TsyIp5F4" target="_blank" rel="noopener">날 위해 눈물 흘려준 과자가게 아주머니 (미야기 현 2부)</a></div>
     <div class="rt"><b>센다이 · 東横INN仙台東口1</b> <span class="ar">→</span> <b>쿠리하라 · ビジネスホテル築館</b></div>
@@ -644,9 +712,16 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-v3ubYpairSc" data-leg="4">🎬 <a href="https://youtu.be/v3ubYpairSc" target="_blank" rel="noopener">일본 경찰은 검문시 무엇을 물어볼까? (특별편)</a> <span>2026.05.15 게시</span></div>
+<article class="ep-card" id="v-v3ubYpairSc" data-v="v3ubYpairSc" data-leg="4">
+  <a class="th" href="https://youtu.be/v3ubYpairSc" aria-label="일본 경찰은 검문시 무엇을 물어볼까? (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/v3ubYpairSc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/v3ubYpairSc" target="_blank" rel="noopener">일본 경찰은 검문시 무엇을 물어볼까? (특별편)</a></div>
+    <div class="mt">📺 2026.05.15 게시</div>
+    <div class="bt"><a href="#v-v3ubYpairSc" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-Ip-LGP8rORM" data-v="Ip-LGP8rORM" data-leg="4">
-  <a class="th" href="https://youtu.be/Ip-LGP8rORM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ip-LGP8rORM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Ip-LGP8rORM" aria-label="센다이로 걷다보면 생기는 일들 (미야기 현 1부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ip-LGP8rORM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/Ip-LGP8rORM" target="_blank" rel="noopener">센다이로 걷다보면 생기는 일들 (미야기 현 1부)</a></div>
     <div class="rt"><b>다테 · Royal Hotel Hoteiya</b> <span class="ar">→</span> <b>센다이 · 東横INN仙台東口1</b></div>
@@ -657,7 +732,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-J519bHeFobE" data-v="J519bHeFobE" data-leg="4">
-  <a class="th" href="https://youtu.be/J519bHeFobE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J519bHeFobE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/J519bHeFobE" aria-label="그럼에도 불구하고 나아가야 하는 도시  (후쿠시마) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J519bHeFobE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/J519bHeFobE" target="_blank" rel="noopener">그럼에도 불구하고 나아가야 하는 도시  (후쿠시마)</a></div>
     <div class="rt"><b>신시라카와 · Meltu Satou 신시라카와</b> <span class="ar">→</span> <b>다테 · Royal Hotel Hoteiya</b></div>
@@ -668,7 +743,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-KT8vtSJ7lE8" data-v="KT8vtSJ7lE8" data-leg="4">
-  <a class="th" href="https://youtu.be/KT8vtSJ7lE8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KT8vtSJ7lE8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/KT8vtSJ7lE8" aria-label="일본 수도권 끝자락을 걸으면 생기는 일  (도치기현 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KT8vtSJ7lE8/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/KT8vtSJ7lE8" target="_blank" rel="noopener">일본 수도권 끝자락을 걸으면 생기는 일  (도치기현 2부)</a></div>
     <div class="rt"><b>우츠노미야 · 東横INN宇都宮駅前2</b> <span class="ar">→</span> <b>신시라카와 · Meltu Satou 신시라카와</b></div>
@@ -679,7 +754,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-lXP_H4MUchE" data-v="lXP_H4MUchE" data-leg="4">
-  <a class="th" href="https://youtu.be/lXP_H4MUchE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lXP_H4MUchE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/lXP_H4MUchE" aria-label="일본 사람들도 여기서는 소식모드 해제  (우츠노미야) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lXP_H4MUchE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/lXP_H4MUchE" target="_blank" rel="noopener">일본 사람들도 여기서는 소식모드 해제  (우츠노미야)</a></div>
     <div class="rt"><b>카스카베 · 東横INN春日部駅西口</b> <span class="ar">→</span> <b>우츠노미야 · 東横INN宇都宮駅前2</b></div>
@@ -690,7 +765,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-lbfDJzq-Q_A" data-v="lbfDJzq-Q_A" data-leg="4">
-  <a class="th" href="https://youtu.be/lbfDJzq-Q_A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lbfDJzq-Q_A/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/lbfDJzq-Q_A" aria-label="도쿄를 떠나야만 보이는 것들 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lbfDJzq-Q_A/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/lbfDJzq-Q_A" target="_blank" rel="noopener">도쿄를 떠나야만 보이는 것들</a></div>
     <div class="rt"><b>도쿄 · ナインアワーズ人形町</b> <span class="ar">→</span> <b>카스카베 · 東横INN春日部駅西口</b></div>
@@ -701,7 +776,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-09VbSedHeIA" data-v="09VbSedHeIA" data-leg="4">
-  <a class="th" href="https://youtu.be/09VbSedHeIA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/09VbSedHeIA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/09VbSedHeIA" aria-label="하코네에서 도쿄까지 무박2일 100km, 완전군장으로 가능할까? 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/09VbSedHeIA/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/09VbSedHeIA" target="_blank" rel="noopener">하코네에서 도쿄까지 무박2일 100km, 완전군장으로 가능할까?</a></div>
     <div class="rt"><b>하코네초 · Rohen Ashinoko</b> <span class="ar">→</span> <b>도쿄역</b></div>
@@ -712,7 +787,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-5a3IneEIKhM" data-v="5a3IneEIKhM" data-leg="4">
-  <a class="th" href="https://youtu.be/5a3IneEIKhM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5a3IneEIKhM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/5a3IneEIKhM" aria-label="하코네, 도쿄로 가는 최후이자 극악의 깔딱고개 (시즈오카현 3부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5a3IneEIKhM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/5a3IneEIKhM" target="_blank" rel="noopener">하코네, 도쿄로 가는 최후이자 극악의 깔딱고개 (시즈오카현 3부)</a></div>
     <div class="rt"><b>시즈오카 · 스루가 건강랜드</b> <span class="ar">→</span> <b>하코네초 · Rohen Ashinoko</b></div>
@@ -723,7 +798,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-yuJ6i_nnXmc" data-v="yuJ6i_nnXmc" data-leg="4">
-  <a class="th" href="https://youtu.be/yuJ6i_nnXmc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yuJ6i_nnXmc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/yuJ6i_nnXmc" aria-label="시즈오카 횡단도중 낯선 일본 여인이 말을 걸어왔다 (시즈오카현 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yuJ6i_nnXmc/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/yuJ6i_nnXmc" target="_blank" rel="noopener">시즈오카 횡단도중 낯선 일본 여인이 말을 걸어왔다 (시즈오카현 2부)</a></div>
     <div class="rt"><b>카케가와 · 東横INN掛川駅新幹線南口</b> <span class="ar">→</span> <b>시즈오카 · 스루가 건강랜드</b></div>
@@ -734,7 +809,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-468OJ4VQ03k" data-v="468OJ4VQ03k" data-leg="4">
-  <a class="th" href="https://youtu.be/468OJ4VQ03k" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/468OJ4VQ03k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/468OJ4VQ03k" aria-label="하마마츠에서 또 친절 당했습니다 (시즈오카현) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/468OJ4VQ03k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/468OJ4VQ03k" target="_blank" rel="noopener">하마마츠에서 또 친절 당했습니다 (시즈오카현)</a></div>
     <div class="rt"><b>코사이시 · ホテルルートイン浜名湖</b> <span class="ar">→</span> <b>카케가와 · 東横INN掛川駅新幹線南口</b></div>
@@ -745,7 +820,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-rQIgVMcDSQU" data-v="rQIgVMcDSQU" data-leg="4">
-  <a class="th" href="https://youtu.be/rQIgVMcDSQU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/rQIgVMcDSQU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/rQIgVMcDSQU" aria-label="관광지가 아닌 일본을 걸었습니다 (무대사 특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/rQIgVMcDSQU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#c2255c"></span><a href="https://youtu.be/rQIgVMcDSQU" target="_blank" rel="noopener">관광지가 아닌 일본을 걸었습니다 (무대사 특별편)</a></div>
     <div class="rt"><b>치류 · 東横INN 名鉄知立駅前</b> <span class="ar">→</span> <b>코사이시 · ホテルルートイン浜名湖</b></div>
@@ -756,7 +831,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-JnJhribss-I" data-v="JnJhribss-I" data-leg="3">
-  <a class="th" href="https://youtu.be/JnJhribss-I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JnJhribss-I/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/JnJhribss-I" aria-label="나고야에 숨겨진 일본 최강의 무기 (아이치현) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JnJhribss-I/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/JnJhribss-I" target="_blank" rel="noopener">나고야에 숨겨진 일본 최강의 무기 (아이치현)</a></div>
     <div class="rt"><b>하시마 · 東横INN 岐阜羽島駅新幹線南口</b> <span class="ar">→</span> <b>치류 · 東横INN 名鉄知立駅前</b></div>
@@ -767,7 +842,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-KVVtzJbbKnE" data-v="KVVtzJbbKnE" data-leg="3">
-  <a class="th" href="https://youtu.be/KVVtzJbbKnE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KVVtzJbbKnE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/KVVtzJbbKnE" aria-label="고작 6시간만에 끝난 일본역사상 가장 중요한 전투 (기후현) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/KVVtzJbbKnE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/KVVtzJbbKnE" target="_blank" rel="noopener">고작 6시간만에 끝난 일본역사상 가장 중요한 전투 (기후현)</a></div>
     <div class="rt"><b>마이바라 · メグルヤ【廻屋】</b> <span class="ar">→</span> <b>하시마 · 東横INN 岐阜羽島駅新幹線南口</b></div>
@@ -778,7 +853,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-JOYl76esobw" data-v="JOYl76esobw" data-leg="3">
-  <a class="th" href="https://youtu.be/JOYl76esobw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JOYl76esobw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/JOYl76esobw" aria-label="사무라이들이 걷던 길 나카센도 (시가현 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JOYl76esobw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/JOYl76esobw" target="_blank" rel="noopener">사무라이들이 걷던 길 나카센도 (시가현 2부)</a></div>
     <div class="rt"><b>히코네 · 東横INN 彦根駅東口</b> <span class="ar">→</span> <b>마이바라 · メグルヤ【廻屋】</b></div>
@@ -789,7 +864,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-bHyjYxz2vic" data-v="bHyjYxz2vic" data-leg="3">
-  <a class="th" href="https://youtu.be/bHyjYxz2vic" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bHyjYxz2vic/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/bHyjYxz2vic" aria-label="일본의 수도가 될뻔한 땅 (시가현) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bHyjYxz2vic/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/bHyjYxz2vic" target="_blank" rel="noopener">일본의 수도가 될뻔한 땅 (시가현)</a></div>
     <div class="rt"><b>오쓰 · 快活CLUB 大津膳所店</b> <span class="ar">→</span> <b>히코네 · 東横INN 彦根駅東口</b></div>
@@ -800,7 +875,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-UwJsBYKEqdE" data-v="UwJsBYKEqdE" data-leg="3">
-  <a class="th" href="https://youtu.be/UwJsBYKEqdE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UwJsBYKEqdE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/UwJsBYKEqdE" aria-label="교토, 모든 걸 돌려버리는 도시 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UwJsBYKEqdE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/UwJsBYKEqdE" target="_blank" rel="noopener">교토, 모든 걸 돌려버리는 도시</a></div>
     <div class="rt"><b>시마모토 · 淀川河川公園 島本地区</b> <span class="ar">→</span> <b>오쓰 · 快活CLUB 大津膳所店</b></div>
@@ -811,7 +886,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-Yy1HWadmW7U" data-v="Yy1HWadmW7U" data-leg="3">
-  <a class="th" href="https://youtu.be/Yy1HWadmW7U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yy1HWadmW7U/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Yy1HWadmW7U" aria-label="오사카와 교토의 어색한 사이 (오사카 2부) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yy1HWadmW7U/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/Yy1HWadmW7U" target="_blank" rel="noopener">오사카와 교토의 어색한 사이 (오사카 2부)</a></div>
     <div class="rt"><b>오사카 난바 · Y's CABIN 오사카난바</b> <span class="ar">→</span> <b>시마모토 · 淀川河川公園 島本地区</b></div>
@@ -822,7 +897,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-aI6GodOUVGQ" data-v="aI6GodOUVGQ" data-leg="3">
-  <a class="th" href="https://youtu.be/aI6GodOUVGQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aI6GodOUVGQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/aI6GodOUVGQ" aria-label="당신은 모르는 오사카 [무삭제 감독판] 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aI6GodOUVGQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/aI6GodOUVGQ" target="_blank" rel="noopener">당신은 모르는 오사카 [무삭제 감독판]</a></div>
     <div class="rt"><b>오사카부 한난시 · 노숙 — 하코츠쿠리</b> <span class="ar">→</span> <b>오사카 난바 · Y's CABIN 오사카난바</b></div>
@@ -833,7 +908,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-Sf1TmN3Ko_4" data-v="Sf1TmN3Ko_4" data-leg="3">
-  <a class="th" href="https://youtu.be/Sf1TmN3Ko_4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Sf1TmN3Ko_4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Sf1TmN3Ko_4" aria-label="드디어 혼슈 종주를 시작합니다 (와카야마) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Sf1TmN3Ko_4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#ae3ec9"></span><a href="https://youtu.be/Sf1TmN3Ko_4" target="_blank" rel="noopener">드디어 혼슈 종주를 시작합니다 (와카야마)</a></div>
     <div class="rt"><b>와카야마 항</b> <span class="ar">→</span> <b>오사카부 한난시 · 노숙 — 하코츠쿠리</b></div>
@@ -844,7 +919,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-bqz_ESNSU9o" data-v="bqz_ESNSU9o" data-leg="2">
-  <a class="th" href="https://youtu.be/bqz_ESNSU9o" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bqz_ESNSU9o/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/bqz_ESNSU9o" aria-label="시코쿠 횡단의 종착지, 도쿠시마로 (도쿠시마 2편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bqz_ESNSU9o/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/bqz_ESNSU9o" target="_blank" rel="noopener">시코쿠 횡단의 종착지, 도쿠시마로 (도쿠시마 2편)</a></div>
     <div class="rt"><b>미마시 와키마치 · 게스트하우스 のどけ屋</b> <span class="ar">→</span> <b>도쿠시마 · ダイワロイネットホテル徳島駅前</b></div>
@@ -855,7 +930,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v--H_0JyETJqY" data-v="-H_0JyETJqY" data-leg="2">
-  <a class="th" href="https://youtu.be/-H_0JyETJqY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-H_0JyETJqY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/-H_0JyETJqY" aria-label="도쿠시마 횡단 도중 만난 온기 한 그릇 (도쿠시마 1편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-H_0JyETJqY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/-H_0JyETJqY" target="_blank" rel="noopener">도쿠시마 횡단 도중 만난 온기 한 그릇 (도쿠시마 1편)</a></div>
     <div class="rt"><b>시코쿠중앙시 · ホテルルートイン四国中央 三島川之江インター</b> <span class="ar">→</span> <b>미마시 와키마치 · 게스트하우스 のどけ屋</b></div>
@@ -866,7 +941,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-stSAuUKpMGY" data-v="stSAuUKpMGY" data-leg="2">
-  <a class="th" href="https://youtu.be/stSAuUKpMGY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/stSAuUKpMGY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/stSAuUKpMGY" aria-label="세토내해의 남단을 지나  (에히메 5편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/stSAuUKpMGY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/stSAuUKpMGY" target="_blank" rel="noopener">세토내해의 남단을 지나  (에히메 5편)</a></div>
     <div class="rt"><b>시코쿠중앙시 · HOTEL AZ 愛媛土居インター店</b> <span class="ar">→</span> <b>시코쿠중앙시 · ホテルルートイン四国中央 三島川之江インター</b></div>
@@ -876,9 +951,16 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   </div>
   <div class="ep-rows" hidden></div>
 </article>
-<div class="ep-mini" id="v-qKlNvXU-LFs" data-leg="2">🎬 <a href="https://youtu.be/qKlNvXU-LFs" target="_blank" rel="noopener">일본이 봄을 맞는 방법 (특별편)</a> <span>2026.02.03 게시</span></div>
+<article class="ep-card" id="v-qKlNvXU-LFs" data-v="qKlNvXU-LFs" data-leg="2">
+  <a class="th" href="https://youtu.be/qKlNvXU-LFs" aria-label="일본이 봄을 맞는 방법 (특별편) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/qKlNvXU-LFs/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <div class="bd">
+    <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/qKlNvXU-LFs" target="_blank" rel="noopener">일본이 봄을 맞는 방법 (특별편)</a></div>
+    <div class="mt">📺 2026.02.03 게시</div>
+    <div class="bt"><a href="#v-qKlNvXU-LFs" class="lk" title="이 편 링크">#</a></div>
+  </div>
+</article>
 <article class="ep-card" id="v-DpoNsOn7Qqk" data-v="DpoNsOn7Qqk" data-leg="2">
-  <a class="th" href="https://youtu.be/DpoNsOn7Qqk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/DpoNsOn7Qqk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/DpoNsOn7Qqk" aria-label="일본 아저씨가 말없이 건네주신 | 일본 에히메 현 4부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/DpoNsOn7Qqk/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/DpoNsOn7Qqk" target="_blank" rel="noopener">일본 아저씨가 말없이 건네주신 | 일본 에히메 현 4부 (도보종주)</a></div>
     <div class="rt"><b>마쓰야마 · サウナ&amp;スパ・ホテル 喜助の宿 松山駅前店</b> <span class="ar">→</span> <b>니이하마 · 東横イン 新居浜駅前</b></div>
@@ -889,7 +971,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-vYtLQS7bnuU" data-v="vYtLQS7bnuU" data-leg="2">
-  <a class="th" href="https://youtu.be/vYtLQS7bnuU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vYtLQS7bnuU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/vYtLQS7bnuU" aria-label="마쓰야마까지 걸어가면 생기는 일 | 일본 에히메 현 3부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vYtLQS7bnuU/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/vYtLQS7bnuU" target="_blank" rel="noopener">마쓰야마까지 걸어가면 생기는 일 | 일본 에히메 현 3부 (도보종주)</a></div>
     <div class="rt"><b>우치코 · UCHIKOBARE Guest house</b> <span class="ar">→</span> <b>마쓰야마 · サウナ&amp;スパ・ホテル 喜助の宿 松山駅前店</b></div>
@@ -900,7 +982,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-yRE4Nbe9kI4" data-v="yRE4Nbe9kI4" data-leg="2">
-  <a class="th" href="https://youtu.be/yRE4Nbe9kI4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yRE4Nbe9kI4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/yRE4Nbe9kI4" aria-label="오즈, 마법사는 없지만 마법 같은 일들이 가득한 소도시 | 일본 에히메 현 2부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yRE4Nbe9kI4/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/yRE4Nbe9kI4" target="_blank" rel="noopener">오즈, 마법사는 없지만 마법 같은 일들이 가득한 소도시 | 일본 에히메 현 2부 (도보종주)</a></div>
     <div class="rt"><b>야와타하마 · スーパーホテル八幡浜</b> <span class="ar">→</span> <b>우치코 · UCHIKOBARE Guest house</b></div>
@@ -911,7 +993,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-SxIDX-qte0k" data-v="SxIDX-qte0k" data-leg="2">
-  <a class="th" href="https://youtu.be/SxIDX-qte0k" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SxIDX-qte0k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/SxIDX-qte0k" aria-label="사다미사키에서 야와타하마까지 도보여행 | 일본 에히메 현 1부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SxIDX-qte0k/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2b8a3e"></span><a href="https://youtu.be/SxIDX-qte0k" target="_blank" rel="noopener">사다미사키에서 야와타하마까지 도보여행 | 일본 에히메 현 1부 (도보종주)</a></div>
     <div class="rt"><b>오이타 · 佐賀関港</b> <span class="ar">→</span> <b>야와타하마 · スーパーホテル八幡浜</b></div>
@@ -922,7 +1004,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-JkgxGXJWv4U" data-v="JkgxGXJWv4U" data-leg="1">
-  <a class="th" href="https://youtu.be/JkgxGXJWv4U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JkgxGXJWv4U/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/JkgxGXJWv4U" aria-label="일본 소도시 쇼나이에서 규슈의 끝까지 | 오이타 현 3부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JkgxGXJWv4U/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/JkgxGXJWv4U" target="_blank" rel="noopener">일본 소도시 쇼나이에서 규슈의 끝까지 | 오이타 현 3부 (도보종주)</a></div>
     <div class="rt"><b>유후 · 庄内 부근 노숙</b> <span class="ar">→</span> <b>오이타 <span class="nil">(숙영지 미확인)</span></b></div>
@@ -933,7 +1015,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-jU8mlY3EtIM" data-v="jU8mlY3EtIM" data-leg="1">
-  <a class="th" href="https://youtu.be/jU8mlY3EtIM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jU8mlY3EtIM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/jU8mlY3EtIM" aria-label="스즈메가 잠근 문, 그 너머의 공간 | 일본 오이타 현 2부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jU8mlY3EtIM/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/jU8mlY3EtIM" target="_blank" rel="noopener">스즈메가 잠근 문, 그 너머의 공간 | 일본 오이타 현 2부 (도보종주)</a></div>
     <div class="rt"><b>아마가세 · 旅館 日田屋</b> <span class="ar">→</span> <b>유후 · 庄内 부근 노숙</b></div>
@@ -944,7 +1026,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-Yiqkmjx-SDw" data-v="Yiqkmjx-SDw" data-leg="1">
-  <a class="th" href="https://youtu.be/Yiqkmjx-SDw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yiqkmjx-SDw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Yiqkmjx-SDw" aria-label="자연이 숨쉬는 힐링마을 일본 히타 아마가세 | 오이타 현 1부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yiqkmjx-SDw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/Yiqkmjx-SDw" target="_blank" rel="noopener">자연이 숨쉬는 힐링마을 일본 히타 아마가세 | 오이타 현 1부 (도보종주)</a></div>
     <div class="rt"><b>히타 · ホテルソシア</b> <span class="ar">→</span> <b>아마가세 · 旅館 日田屋</b></div>
@@ -955,7 +1037,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-le4MBr4AmHo" data-v="le4MBr4AmHo" data-leg="1">
-  <a class="th" href="https://youtu.be/le4MBr4AmHo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/le4MBr4AmHo/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/le4MBr4AmHo" aria-label="눈을 씻고 찾아도 없는 일본 방지턱 | 후쿠오카 현 2부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/le4MBr4AmHo/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/le4MBr4AmHo" target="_blank" rel="noopener">눈을 씻고 찾아도 없는 일본 방지턱 | 후쿠오카 현 2부 (도보종주)</a></div>
     <div class="rt"><b>치쿠젠 · HOTEL R9 The Yard 筑前</b> <span class="ar">→</span> <b>우키하 · HOTEL AZ 福岡うきは店</b></div>
@@ -966,7 +1048,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-NWjqayWBy9I" data-v="NWjqayWBy9I" data-leg="1">
-  <a class="th" href="https://youtu.be/NWjqayWBy9I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NWjqayWBy9I/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/NWjqayWBy9I" aria-label="(삭제본) 일본 시골마을에서 받은 따스함 | 후쿠오카 현 2.5부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NWjqayWBy9I/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/NWjqayWBy9I" target="_blank" rel="noopener">(삭제본) 일본 시골마을에서 받은 따스함 | 후쿠오카 현 2.5부 (도보종주)</a></div>
     <div class="rt"><b>우키하 · HOTEL AZ 福岡うきは店</b> <span class="ar">→</span> <b>히타 · ホテルソシア</b></div>
@@ -977,7 +1059,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-C4Rkurz3wJw" data-v="C4Rkurz3wJw" data-leg="1">
-  <a class="th" href="https://youtu.be/C4Rkurz3wJw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/C4Rkurz3wJw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/C4Rkurz3wJw" aria-label="일본의 일상으로 걸어 들어가다 | 후쿠오카 현 1부 (도보종주) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/C4Rkurz3wJw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#d9480f"></span><a href="https://youtu.be/C4Rkurz3wJw" target="_blank" rel="noopener">일본의 일상으로 걸어 들어가다 | 후쿠오카 현 1부 (도보종주)</a></div>
     <div class="rt"><b>부산항 국제여객터미널</b> <span class="ar">→</span> <b>치쿠젠 · HOTEL R9 The Yard 筑前</b></div>
@@ -988,7 +1070,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-cG6vEnq32WQ" data-v="cG6vEnq32WQ" data-leg="0">
-  <a class="th" href="https://youtu.be/cG6vEnq32WQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/cG6vEnq32WQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/cG6vEnq32WQ" aria-label="눈 3cm에 멈추는 도시의 비밀 (밀양 → 부산) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/cG6vEnq32WQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2f6fdf"></span><a href="https://youtu.be/cG6vEnq32WQ" target="_blank" rel="noopener">눈 3cm에 멈추는 도시의 비밀 (밀양 → 부산)</a></div>
     <div class="rt"><b>밀양 · 더 반 호텔 밀양</b> <span class="ar">→</span> <b>부산항 국제여객터미널</b></div>
@@ -999,7 +1081,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-e12C8K8fzXY" data-v="e12C8K8fzXY" data-leg="0">
-  <a class="th" href="https://youtu.be/e12C8K8fzXY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/e12C8K8fzXY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/e12C8K8fzXY" aria-label="남성현 터널을 걸어서 통과하면 생기는 일 (대구 → 밀양) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/e12C8K8fzXY/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2f6fdf"></span><a href="https://youtu.be/e12C8K8fzXY" target="_blank" rel="noopener">남성현 터널을 걸어서 통과하면 생기는 일 (대구 → 밀양)</a></div>
     <div class="rt"><b>대구 · 東横INN 대구동성로</b> <span class="ar">→</span> <b>밀양 · 더 반 호텔 밀양</b></div>
@@ -1010,7 +1092,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-4oNyO2axltQ" data-v="4oNyO2axltQ" data-leg="0">
-  <a class="th" href="https://youtu.be/4oNyO2axltQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4oNyO2axltQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/4oNyO2axltQ" aria-label="모든 길은 동성로로 통한다 (추풍령 → 대구) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4oNyO2axltQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2f6fdf"></span><a href="https://youtu.be/4oNyO2axltQ" target="_blank" rel="noopener">모든 길은 동성로로 통한다 (추풍령 → 대구)</a></div>
     <div class="rt"><b>김천 도로변 노숙</b> <span class="ar">→</span> <b>대구 · 東横INN 대구동성로</b></div>
@@ -1021,7 +1103,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-NQ8zd2Uwy7A" data-v="NQ8zd2Uwy7A" data-leg="0">
-  <a class="th" href="https://youtu.be/NQ8zd2Uwy7A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NQ8zd2Uwy7A/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/NQ8zd2Uwy7A" aria-label="구 경부고속도로(폐도로)를 따라 걸으면 생기는일 (옥천 → 추풍령) 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NQ8zd2Uwy7A/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2f6fdf"></span><a href="https://youtu.be/NQ8zd2Uwy7A" target="_blank" rel="noopener">구 경부고속도로(폐도로)를 따라 걸으면 생기는일 (옥천 → 추풍령)</a></div>
     <div class="rt"><b>옥천 대청호텔</b> <span class="ar">→</span> <b>김천 도로변 노숙</b></div>
@@ -1032,7 +1114,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   <div class="ep-rows" hidden></div>
 </article>
 <article class="ep-card" id="v-Dk02WdBJYkE" data-v="Dk02WdBJYkE" data-leg="0">
-  <a class="th" href="https://youtu.be/Dk02WdBJYkE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Dk02WdBJYkE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
+  <a class="th" href="https://youtu.be/Dk02WdBJYkE" aria-label="걸어서 지구를 한바퀴 돈다면? 영상 보기" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Dk02WdBJYkE/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></a>
   <div class="bd">
     <div class="tt"><span class="sw" style="background:#2f6fdf"></span><a href="https://youtu.be/Dk02WdBJYkE" target="_blank" rel="noopener">걸어서 지구를 한바퀴 돈다면?</a></div>
     <div class="rt"><b>평택 부용산</b> <span class="ar">→</span> <b>옥천 대청호텔</b></div>
@@ -1953,7 +2035,7 @@ footer { color:var(--sub); font-size:12.5px; padding:24px 0 40px; line-height:1.
   날짜·장소는 영상 속 발언·손목시계·표지판으로 판독한 것이라 틀릴 수 있습니다. ▶ 링크는 좡발짱 유튜브의 해당 장면으로 이동합니다.<br>
   지도 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · 타일 © Esri · 영상·썸네일의 권리는 좡발짱(JuaniWalker)에게 있습니다.<br>
   틀린 곳을 발견하셨나요? <a href="https://github.com/shin-seokyoung/juaniwalker/issues/new?template=correction.yml" target="_blank" rel="noopener">📮 날짜·장소 정정 제보</a> · <a href="https://github.com/shin-seokyoung/juaniwalker/issues/new?template=suggestion.yml" target="_blank" rel="noopener">💡 사이트 제안</a> (GitHub 계정 필요)<br>
-  마지막 갱신 2026.12.08
+  마지막 갱신 2026.12.09
 </footer>
 </div>
 
